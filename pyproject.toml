@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "veerswap-address-validator"
+version = "1.0.0"
+description = "Zero-dependency offline multi-chain cryptocurrency address and destination-tag/memo validator."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [
+    {name = "VeerSwap", email = "support@veerswap.com"}
+]
+keywords = ["crypto", "blockchain", "address", "validator", "memo", "destination-tag", "web3", "cross-chain"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://veerswap.com/"
+Documentation = "https://veerswap.com/openapi.json"
+Repository = "https://github.com/naonao7k7k-cloud/multichain-memo-address-validator"
+"Security Policy" = "https://veerswap.com/security"
+
+[tool.setuptools.packages.find]
+where = ["src"]
